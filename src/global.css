@@ -1,0 +1,80 @@
+/**
+ * Palette — brand #80333B (burgundy)
+ * Chỉnh màu tại đây; Tailwind đọc qua tailwind.config.js
+ */
+
+:root {
+  /* Brand reference */
+  --color-brand: #80333b;
+  --color-brand-rgb: 128 51 59;
+  --color-brand-hover: #6a2a31;
+  --color-brand-hover-rgb: 106 42 49;
+  --color-brand-deep: #4e1f25;
+  --color-brand-deep-rgb: 78 31 37;
+  --color-brand-muted: rgba(128, 51, 59, 0.08);
+
+  /* Semantic accent */
+  --color-accent: var(--color-brand);
+  --color-accent-hover: var(--color-brand-hover);
+  --color-accent-muted: var(--color-brand-muted);
+
+  /* Warm neutrals */
+  --color-ink: #1c1517;
+  --color-ink-rgb: 28 21 23;
+  --color-cream: #fbf8f8;
+  --color-cream-rgb: 251 248 248;
+  --color-stone-150: #f0eaea;
+  --color-stone-150-rgb: 240 234 234;
+  --color-stone-250: #ddd2d3;
+  --color-stone-250-rgb: 221 210 211;
+
+  /* Ambient */
+  --color-brand-glow-soft: rgba(128, 51, 59, 0.05);
+  --color-brand-glow: rgba(128, 51, 59, 0.06);
+  --color-ink-glow: rgba(28, 21, 23, 0.04);
+
+  --gradient-hero-ambient: radial-gradient(
+      ellipse 70% 55% at 15% 20%,
+      var(--color-brand-glow) 0%,
+      transparent 65%
+    ),
+    radial-gradient(
+      ellipse 50% 40% at 85% 75%,
+      var(--color-ink-glow) 0%,
+      transparent 60%
+    );
+
+  --gradient-experience-ambient: radial-gradient(
+    ellipse 60% 50% at 90% 10%,
+    var(--color-brand-glow-soft) 0%,
+    transparent 55%
+  );
+
+  --gradient-skills-ambient: radial-gradient(
+    ellipse 55% 45% at 8% 60%,
+    var(--color-brand-glow-soft) 0%,
+    transparent 55%
+  );
+
+  --shadow-card-light: 0 16px 40px -12px rgba(28, 21, 23, 0.08);
+  --shadow-card-dark: 0 20px 48px -16px rgba(78, 31, 37, 0.35);
+  --shadow-education: 0 16px 40px -12px rgba(28, 21, 23, 0.06);
+
+  --color-stroke-display: rgba(128, 51, 59, 0.12);
+  --color-stroke-display-reflect: rgba(128, 51, 59, 0.14);
+
+  /* Contact section (dark surface) */
+  --color-surface-dark: #241316;
+  --color-surface-dark-rgb: 36 19 22;
+  --color-surface-elevated: rgba(251, 248, 248, 0.04);
+  --color-border-on-dark: rgba(251, 248, 248, 0.1);
+  --color-input-dark: rgba(251, 248, 248, 0.06);
+
+  --gradient-contact-ambient: radial-gradient(
+    ellipse 50% 60% at 20% 0%,
+    rgba(128, 51, 59, 0.12) 0%,
+    transparent 55%
+  );
+
+  --shadow-contact-card: 0 24px 56px -20px rgba(0, 0, 0, 0.45);
+}
